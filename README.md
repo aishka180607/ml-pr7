@@ -105,10 +105,3 @@ After that `show_results.py` shows that every row in `input_data` has a predicti
 
 ![Database results](screenshots/database_results.png)
 
-## Scheduling with cron (other option)
-
-Instead of `scheduler.py` the batch script can be run by cron. Open crontab with `crontab -e` and add this line (change the path to your folder):
-```
-*/5 * * * * cd /path/to/project && venv/bin/python batch_predict.py >> batch.log 2>&1
-```
-`*/5 * * * *` means every 5 minutes. The output of every run is saved in `batch.log`.
